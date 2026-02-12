@@ -77,7 +77,7 @@ midloop:
     jal x0, loop #jump back to loop
 
 end:
-    jalr x0, 0(x1) #end
+    jalr x0, x1, 0 #end
 
 #END of your CODE
 
